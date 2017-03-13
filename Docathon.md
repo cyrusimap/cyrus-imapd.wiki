@@ -9,22 +9,22 @@ Low Hanging Fruit
 Collect/generate a list of easy items to ask for help from the Cyrus population with. 
 
 * There are a couple of things marked help-wanted, first-timers in the issue tracker.
-* Fix up the sample cyrus.conf files #59
-* Empty man pages #54
+* Fix up the sample cyrus.conf files [#59](https://github.com/cyrusimap/cyrus-imapd/issues/59)
+* Empty man pages pages [#54](https://github.com/cyrusimap/cyrus-imapd/issues/54)
 * ...
 
 Duplication
 -----------
 
-There's README files scattered everywhere. They often duplicate info in the rst files/web pages. Can we either
-
-* Update the README content to just point to the relevant web pages
-* Autogenerate the README content from rst
+* There's README files scattered everywhere. They often duplicate info in the rst files/web pages. Can we either
+    * Update the README content to just point to the relevant web pages
+    * Autogenerate the README content from rst
+* Automate man page generation [#1790](https://github.com/cyrusimap/cyrus-imapd/issues/1790)
 
 Clean the internet
 ------------------
 
-#55 - I need to stop procrastinating
+[#55](https://github.com/cyrusimap/cyrus-imapd/issues/55) - I need to stop procrastinating
 
 Larger items
 ------------
@@ -35,7 +35,7 @@ Meatier topics to gather info on and write. May not complete.
 
   * CardDAV and CalDAV
   * Notifications
-  * Murder
+  * Murder [#1042](https://github.com/cyrusimap/cyrus-imapd/issues/1042)
   * NNTP (kmurchison)
   * ... ?
 
@@ -55,3 +55,7 @@ Cyrus has a number of repositories that support Cyrus. They need documentation s
 * imaptest?
 * cyrus.works
 
+What else is already in GitHub?
+-------------------------------
+
+[All open documentation issues](https://github.com/cyrusimap/cyrus-imapd/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Adocumentation)
