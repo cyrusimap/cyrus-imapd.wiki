@@ -1,17 +1,19 @@
 Docathon
 ========
 
-Docathon: it's like a hackathon but for docs. Monday April 3 - Thursday April 13.
+Docathon: it's like a hackathon but for docs! Monday April 3 - Thursday April 13.
+
+A project without good documentation stops new adopters and makes it hard for existing users to stay current. 
 
 Low Hanging Fruit
 -----------------
 
-Collect/generate a list of easy items to ask for help from the Cyrus population with. 
+There are a couple of things marked [help-wanted, first-timers](https://github.com/cyrusimap/cyrus-imapd/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Adocumentation%20label%3Afirst-timers) in the issue tracker:
 
-* There are a couple of things marked help-wanted, first-timers in the issue tracker.
 * Fix up the sample cyrus.conf files [#59](https://github.com/cyrusimap/cyrus-imapd/issues/59)
 * Empty man pages pages [#54](https://github.com/cyrusimap/cyrus-imapd/issues/54)
-* ...
+* Integrate doc/legacy [#1769](https://github.com/cyrusimap/cyrus-imapd/issues/1769)
+* Running cyrus components in a debugger [#1330](https://github.com/cyrusimap/cyrus-imapd/issues/1330)
 
 Duplication
 -----------
@@ -24,12 +26,12 @@ Duplication
 Clean the internet
 ------------------
 
-[#55](https://github.com/cyrusimap/cyrus-imapd/issues/55) - I need to stop procrastinating
+Old information does nobody any good.
+
+* [#55](https://github.com/cyrusimap/cyrus-imapd/issues/55)
 
 Larger items
 ------------
-
-Meatier topics to gather info on and write. May not complete.
 
 * Set up guides for optional components (as for Xapian)
 
