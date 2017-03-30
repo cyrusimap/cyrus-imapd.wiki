@@ -55,7 +55,7 @@ Cyrus has a number of repositories that support Cyrus. They need documentation s
 * Cyruslibs
 * Cyrusdocker?
 * imaptest?
-* cyrus.works
+* cyrus.works (Chris to contribute overview doc)
 
 What else is already in GitHub?
 -------------------------------
